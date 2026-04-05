@@ -1,8 +1,10 @@
 1. 프로젝트 제목: Othello Mobile Classic
-   발표 영상 자료: 
-GitHub Repository: https://github.com/kangk57/SPGP-M.git
 
-2. 게임 컨셉 (High Concept & Core Mechanics)
+2. 발표 영상 자료:
+
+3. GitHub Repository: https://github.com/kangk57/SPGP-M.git
+
+4. 게임 컨셉 (High Concept & Core Mechanics)
    High Concept: "단 한 수로 판을 뒤집는 전략의 미학, 모바일 정통 오셀로"
 
 핵심 메카닉:
@@ -13,7 +15,7 @@ GitHub Repository: https://github.com/kangk57/SPGP-M.git
 
 승리 조건: 보드가 가득 찼을 때 더 많은 수의 돌을 가진 플레이어 승리.
 
-3. 개발 범위 (Quantitative Scope)
+5. 개발 범위 (Quantitative Scope)
    이번 학기 수업에서 다루는 프레임워크(View 시스템, Canvas 드로잉, 터치 이벤트 처리 등)를 기반으로 합니다.
 
 커스텀 뷰: OthelloBoardView를 통한 8x8 격자 및 애니메이션 렌더링.
@@ -24,7 +26,7 @@ UI 요소: 점수판(Black/White 개수), 현재 차례 표시기, '무효 수' 
 
 상태 관리: 보드 데이터 구조(8x8 Array), 게임 초기화 및 재시작 기능.
 
-4. 예상 게임 실행 흐름 (Screen Flow)
+6. 예상 게임 실행 흐름 (Screen Flow)
    (여기에 직접 그리신 스케치나 에뮬레이터 캡처를 넣으세요)
 
 메인 화면: 게임 시작 버튼과 로고 표시.
@@ -36,7 +38,7 @@ UI 요소: 점수판(Black/White 개수), 현재 차례 표시기, '무효 수' 
 
 결과 화면: 최종 스코어 출력 및 승리자 선언.
 
-5. 개발 일정 (8주 계획: 4/6 시작)
+7. 개발 일정 (8주 계획: 4/6 시작)
 주차,기간,개발 주요 내용
    1주차,4/6 ~ 4/12,기획 및 기본 뷰 구축: Custom View 뼈대 및 기본 격자 드로잉 완성.
    2주차,4/13 ~ 4/19,터치 이벤트 처리: 터치 좌표를 보드의 행/열 인덱스로 변환하는 로직 구현.
